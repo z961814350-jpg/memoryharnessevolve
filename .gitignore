@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+runs/
+downloads/
+storage/
+data/
+*.log
+*.pid
